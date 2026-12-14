@@ -1,0 +1,4 @@
+﻿test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Net sales by month,Overall net sales,PASS,"Totals row on By_Month, By_Category and By_Region sheets; analysis_task02.ipynb section 5"
+T02,Missing or empty,An empty table or a group with zero sales,Empty table: transactions,PASS,"analysis_task02.ipynb section 6 (test T02 output); IF(...=0,""N/A"",...) in workbook formulas"
+T03,Constraint violation,Rows breaking the documented constraints,3 of 6 rows flagged,PASS,analysis_task02.ipynb section 6 (test T03 output)
